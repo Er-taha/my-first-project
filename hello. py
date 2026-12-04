@@ -1,0 +1,9 @@
+
+student_name = "Er-taha"
+course = "Computer Engineering"
+learning = "Git and GitHub"
+
+print("Hello, GitHub!")
+print("Student:", student_name)
+print("Course:", course)
+print("Currently learning:", learning)
